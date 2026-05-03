@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-board: #e5f0db;
+  --color-primary: #aad6a5;
+  --color-secondary: #ffe0a3;
+  --color-accent: #6b8c5c;
+  --color-macaron-green: #D1F7E8;
+  --color-macaron-purple: #E1D8F5;
+  --color-macaron-pink: #F9E1EF;
+  --color-macaron-orange: #FBE5D6;
+  --color-macaron-yellow: #FEF2CD;
+  --color-macaron-peach: #FFD4D4;
+  --color-macaron-blue: #D6EAF8;
+  --color-macaron-mint: #E8F8F5;
+  --font-sans: "Ma+Shan+Zheng", "Comic Sans MS", "Comic Neue", ui-sans-serif, system-ui;
+  --animate-spin-slow: spin 8s linear infinite;
+}
+
+@layer base {
+  body {
+    @apply bg-[#FDFCF0] text-slate-800 antialiased overflow-x-hidden;
+    font-family: var(--font-sans);
+  }
+}
+
+.home-gradient {
+  background: linear-gradient(135deg, #F9FEE6 0%, #FDFCF0 50%, #E8F8F5 100%);
+}
+
+.bubble-shadow {
+  box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.05), 0 10px 15px -5px rgba(0, 0, 0, 0.02);
+}
+
+.title-3d {
+  text-shadow: 0 1px 0 #ccc, 0 2px 0 #c9c9c9, 0 3px 0 #bbb, 0 4px 0 #b9b9b9, 0 5px 0 #aaa, 0 6px 1px rgba(0,0,0,.1), 0 0 5px rgba(0,0,0,.1), 0 1px 3px rgba(0,0,0,.3), 0 3px 5px rgba(0,0,0,.2), 0 5px 10px rgba(0,0,0,.25), 0 10px 10px rgba(0,0,0,.2);
+}
+
+.title-shadow {
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.card-soft-shadow {
+  box-shadow: 0 8px 20px -4px rgba(0, 0, 0, 0.08);
+}
+
+.paper-shadow {
+  box-shadow: 0 10px 25px -5px rgba(107, 140, 92, 0.15), 0 8px 10px -6px rgba(107, 140, 92, 0.1);
+}
+
+.btn-bounce {
+  @apply transition-transform active:scale-95;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-emerald-200 rounded-full;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
